@@ -2,6 +2,16 @@
 
 [Blog](https://kelly-chui.github.io/)  
 
+## 2027
+
+<details>
+  <summary><b>Jan</b></summary>
+
+- Jan 1
+  - LeetCode 278: First Bad Version — [Python](./python/leetcode/leetcode278.py)
+
+</details>
+
 ## 2026
 
 <details>
@@ -40,7 +50,7 @@
 
 - Dec 24
   - LeetCode 319: Bulb Switcher — [Swift](./swift/leetcode/leetcode319.swift)
-  - SW Expert Academy 1859: 백만 장자 프로젝트 - [C++](./cpp/swexpertacademy/sea1859.cpp)
+  - SW Expert Academy 1859: 백만 장자 프로젝트 — [C++](./cpp/swexpertacademy/swea1859.cpp)
 
 - Dec 23
   - LeetCode 2262: Total Appeal of A String — [Python](./python/leetcode/leetcode2262.py)
@@ -271,7 +281,7 @@
 
 - Sep 18
   - LeetCode 1520: Maximum Number of Non-Overlapping Substrings — [Python](./python/leetcode/leetcode1520.py)
-  - Programmers: 중요한 단어를 스포방지 - [Swift](./swift/programmers/%EC%A4%91%EC%9A%94%ED%95%9C%20%EB%8B%A8%EC%96%B4%EB%A5%BC%20%EC%8A%A4%ED%8F%AC%EB%B0%A9%EC%A7%80.swift)
+  - Programmers: 중요한 단어를 스포방지 — [Swift](./swift/programmers/%E1%84%8C%E1%85%AE%E1%86%BC%E1%84%8B%E1%85%AD%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%83%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A5%E1%84%85%E1%85%B3%E1%86%AF%20%E1%84%89%E1%85%B3%E1%84%91%E1%85%A9%E1%84%87%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%B5.swift)
 
 - Sep 17
   - LeetCode 1477: Find Two Non-overlapping Sub-arrays Each With Target Sum — [Swift](./swift/leetcode/leetcode1477.swift)
@@ -544,7 +554,7 @@
 
 - Jun 22
   - LeetCode 1189: Maximum Number of Ballons — [C++](./cpp/leetcode/leetcode1189.cpp)
-  - Maximum Ice Cream Bars - Swift, Python
+  - LeetCode 1833: Maximum Ice Cream Bars — [Swift](./swift/leetcode/leetcode1833.swift), [Python](./python/leetcode/leetcode1833.py)
 
 - Jun 20
   - LeetCode 1840: Maximum Building Height — [C++](./cpp/leetcode/leetcode1840.cpp)
@@ -564,7 +574,7 @@
 
 - Jun 16
   - LeetCode 3612: Process String with Special Operations I — [C++](./cpp/leetcode/leetcode3612.cpp), [Swift](./swift/leetcode/leetcode3612.swift)
-  - LeetCode 2095: Delete the Middle Node of a Linked List — [C++](./cpp/leetcode/leetcode2095b.cpp), [C++](./cpp/leetcode/leetcode2095a.cpp)
+  - LeetCode 2095: Delete the Middle Node of a Linked List — [C++](./cpp/leetcode/leetcode2095a.cpp), [C++](./cpp/leetcode/leetcode2095b.cpp)
 
 - Jun 11
   - LeetCode 3558: Number of Ways to Assign Edge Weights I — [Python](./python/leetcode/leetcode3558.py)
@@ -621,7 +631,7 @@
 
 - May 18
   - LeetCode 1306: Jump Game III — [Python](./python/leetcode/leetcode1306.py)
-  - LeetCode 1343: Jump Game IV - Python
+  - LeetCode 1345: Jump Game IV — [Python](./python/leetcode/leetcode1345.py)
 
 - May 16
   - LeetCode 154: Find Minimum in Rotated Sorted Array II — [Python](./python/leetcode/leetcode154.py)
@@ -641,7 +651,7 @@
   - LeetCode 1665: Minimum Initial Energy to Finish Tasks — [Python](./python/leetcode/leetcode1665.py), [Swift](./swift/leetcode/leetcode1665.swift)
 
 - May 11
-  - LeetCode 2554: Separate the Digits in an Array - Python, Swift
+  - LeetCode 2553: Separate the Digits in an Array — [Python](./python/leetcode/leetcode2553.py), [Swift](./swift/leetcode/leetcode2553.swift)
 
 - May 7
   - LeetCode 3660: Jump Game IX — [Python](./python/leetcode/leetcode3660.py), [Swift](./swift/leetcode/leetcode3660.swift)
@@ -715,7 +725,7 @@
 - Dec 17
   - BOJ 3079: 입국심사 — [Swift](./swift/boj/boj3079.swift)
   - BOJ 3078: 좋은 친구 — [Swift](./swift/boj/boj3078.swift)
-  - BOJ 15684: 사다리 조작 - Swift
+  - BOJ 15684: 사다리 조작 — [Swift](./swift/boj/boj15684.swift)
 
 </details>
 
@@ -741,7 +751,7 @@
 - Sep 2
   - BOJ 2098: 외판원 순회 — [C++](./cpp/boj/boj2098.cpp), [C++](./cpp/boj/boj2098_bruteforce.cpp)
   - BOJ 1004: 어린 왕자 — [Python](./python/boj/boj1004.py)
-  - BOJ 9328: 열쇠 - C++
+  - BOJ 9328: 열쇠 — [Python](./python/boj/boj9328.py)
 
 </details>
 
@@ -767,7 +777,7 @@
   - Programmers: 기둥과 보 설치 — [Python](./python/programmers/%E1%84%80%E1%85%B5%E1%84%83%E1%85%AE%E1%86%BC%E1%84%80%E1%85%AA%20%E1%84%87%E1%85%A9%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8E%E1%85%B5.py)
 
 - Aug 22
-  - Programmers: 미로 탈출 명령어 - Swift
+  - Programmers: 미로 탈출 명령어 — [Swift](./swift/programmers/%EB%AF%B8%EB%A1%9C%20%ED%83%88%EC%B6%9C%20%EB%AA%85%EB%A0%B9%EC%96%B4.swift)
 
 - Aug 21
   - Programmers: 길 찾기 게임 — [Swift](./swift/programmers/%E1%84%80%E1%85%B5%E1%86%AF%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5%20%E1%84%80%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%B7.swift)
@@ -823,7 +833,7 @@
 
 - Jul 22
   - Programmers: 가장 먼 노드 — [Swift](./swift/programmers/%E1%84%80%E1%85%A1%E1%84%8C%E1%85%A1%E1%86%BC%20%E1%84%86%E1%85%A5%E1%86%AB%20%E1%84%82%E1%85%A9%E1%84%83%E1%85%B3.swift)
-  - Programmers: 징검다리 건너기 - C++, Swift - C++, Swift
+  - Programmers: 징검다리 건너기 — [C++](./cpp/programmers/%E1%84%8C%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A5%E1%86%B7%E1%84%83%E1%85%A1%E1%84%85%E1%85%B5%20%E1%84%80%E1%85%A5%E1%86%AB%E1%84%82%E1%85%A5%E1%84%80%E1%85%B5.cpp), [Swift](./swift/programmers/%E1%84%8C%E1%85%B5%E1%86%BC%E1%84%80%E1%85%A5%E1%86%B7%E1%84%83%E1%85%A1%E1%84%85%E1%85%B5%20%E1%84%80%E1%85%A5%E1%86%AB%E1%84%82%E1%85%A5%E1%84%80%E1%85%B5.swift)
 
 - Jul 21
   - Programmers: 단속카메라 — [Python](./python/programmers/%E1%84%83%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8%E1%84%8F%E1%85%A1%E1%84%86%E1%85%A6%E1%84%85%E1%85%A1.py)
@@ -852,7 +862,7 @@
 - Jun 28
   - Programmers: 네트워크 — [C++](./cpp/programmers/%E1%84%82%E1%85%A6%E1%84%90%E1%85%B3%E1%84%8B%E1%85%AF%E1%84%8F%E1%85%B3.cpp)
   - Programmers: 이중우선순위큐 — [Swift](./swift/programmers/%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%AE%E1%86%BC%E1%84%8B%E1%85%AE%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%E1%84%8F%E1%85%B2.swift)
-  - Programmers: 단어 변환 - C++
+  - Programmers: 단어 변환 — [Swift](./swift/programmers/%E1%84%83%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A5%20%E1%84%87%E1%85%A7%E1%86%AB%E1%84%92%E1%85%AA%E1%86%AB.swift)
 
 - Jun 27
   - Programmers: 도넛과 막대 그래프 — [C++](./cpp/programmers/%E1%84%83%E1%85%A9%E1%84%82%E1%85%A5%E1%86%BA%E1%84%80%E1%85%AA%20%E1%84%86%E1%85%A1%E1%86%A8%E1%84%83%E1%85%A2%20%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%84%91%E1%85%B3.cpp)
@@ -892,11 +902,7 @@
 - Jun 10
   - BOJ 16918: 봄버맨 — [Swift](./swift/boj/boj16918.swift)
   - BOJ 16967: 배열 복원하기 — [Swift](./swift/boj/boj16967.swift)
-  - LeetCode 570: Managers with at Least 5 Direct Reports - MySQL
-
-- Jun 9
-  - BOJ 25305: 커트라인 - TypeScript
-  - BOJ 1106: 호텔 - TypeScript
+  - LeetCode 570: Managers with at Least 5 Direct Reports — [SQL](./sql/leetcode/leetcode570.sql)
 
 </details>
 
@@ -940,7 +946,7 @@
   - Programmers: 서버 증설 횟수 — [Swift](./swift/programmers/%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%8C%E1%85%B3%E1%86%BC%E1%84%89%E1%85%A5%E1%86%AF%20%E1%84%92%E1%85%AC%E1%86%BA%E1%84%89%E1%85%AE.swift)
 
 - May 9
-  - BOJ 2295: 세 수의 합 — [Swift](./swift/boj/boj2295%28hash%29.swift), [Swift](./swift/boj/boj2295%28binary%20search%29.swift)
+  - BOJ 2295: 세 수의 합 — [Swift](./swift/boj/boj2295%28binary%20search%29.swift), [Swift](./swift/boj/boj2295%28hash%29.swift)
   - Programmers: 완전범죄 — [Swift](./swift/programmers/%E1%84%8B%E1%85%AA%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%A5%E1%86%B7%E1%84%8C%E1%85%AC.swift)
 
 - May 8
@@ -966,7 +972,7 @@
   <summary><b>Apr</b></summary>
 
 - Apr 30
-  - BOJ 28252: 1로 만들기 2 - Swift
+  - BOJ 12852: 1로 만들기 2 — [Swift](./swift/boj/boj12852.swift)
   - BOJ 2193: 이친수 — [Swift](./swift/boj/boj2193.swift)
 
 - Apr 29
@@ -1083,7 +1089,7 @@
   - BOJ 2623: 음악프로그램 — [Swift](./swift/boj/boj2623.swift)
 
 - Jan 6
-  - Programmers: 순위 검색 — [Swift](./swift/programmers/%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%E1%84%80%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A2%E1%86%A8.swift), [Swift](./swift/programmers/%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%20%E1%84%80%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A2%E1%86%A8.swift)
+  - Programmers: 순위 검색 — [Swift](./swift/programmers/%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%20%E1%84%80%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A2%E1%86%A8.swift), [Swift](./swift/programmers/%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%E1%84%80%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A2%E1%86%A8.swift)
 
 - Jan 5
   - BOJ 30805: 사전 순 최대 공통 부분 수열 — [Swift](./swift/boj/boj30805.swift)
@@ -1106,7 +1112,7 @@
   <summary><b>Dec</b></summary>
 
 - Dec 31
-  - BOJ 1253: 좋다 - Swift 재채점
+  - BOJ 1253: 좋다 (재채점) — [Swift](./swift/boj/boj1253.swift)
   - BOJ 3020: 개똥벌레 — [C++](./cpp/boj/boj3020.cpp)
 
 - Dec 24
@@ -1158,10 +1164,10 @@
 
 - Jul 6
   - BOJ 22866: 탑 보기 — [Swift](./swift/boj/boj22866.swift)
-  - BOJ 2639: 십자카드 문제 - Swift
+  - BOJ 2659: 십자카드 문제 — [Swift](./swift/boj/boj2659.swift)
 
 - Jul 5
-  - BOJ 2012: 등수 매기기 - python
+  - BOJ 2012: 등수 매기기 — [Python](./python/boj/boj2012.py)
 
 </details>
 
@@ -1169,7 +1175,7 @@
   <summary><b>Jun</b></summary>
 
 - Jun 25
-  - BOJ 6986: 절사평균 - python
+  - BOJ 6986: 절사평균 — [Python](./python/boj/boj6986.py)
 
 - Jun 24
   - BOJ 14950: 정복자 — [Swift](./swift/boj/boj14950.swift)
@@ -1302,7 +1308,7 @@
   <summary><b>Apr</b></summary>
 
 - Apr 30
-  - BOJ 19941: 햄버거 분배 - Swift
+  - BOJ 19941: 햄버거 분배 — [Swift](./swift/boj/boj19941.swift)
 
 - Apr 29
   - BOJ 21921: 블로그 — [Swift](./swift/boj/boj21921.swift)
@@ -1320,7 +1326,7 @@
   - BOJ 15989: 1, 2, 3 더하기 4 — [Python](./python/boj/boj15989.py)
 
 - Apr 24
-  - BOJ 12818: A와 B 2 - Python
+  - BOJ 12919: A와 B 2 — [Python](./python/boj/boj12919.py)
 
 - Apr 23
   - BOJ 7682: 틱택토 — [Swift](./swift/boj/boj7682.swift)
@@ -1421,7 +1427,7 @@
 
 - Feb 18
   - BOJ 2096: 내려가기 — [Swift](./swift/boj/boj2096.swift)
-  - BOJ 2448: 별 찍기 - 11 - Swift
+  - BOJ 2448: 별 찍기 - 11 — [C++](./cpp/boj/boj2448.cpp)
 
 - Feb 16
   - BOJ 18110: solved.ac — [C++](./cpp/boj/boj18110.cpp)
@@ -1510,7 +1516,7 @@
   - BOJ 1039: 교환 — [Swift](./swift/boj/boj1039.swift)
 
 - Oct 5
-  - BOJ 2647: 용액 - Swift
+  - BOJ 2467: 용액 — [Swift](./swift/boj/boj2467.swift)
 
 </details>
 
@@ -1539,7 +1545,7 @@
 
 - Jul 9
   - BOJ 2493: 탑 — [Swift](./swift/boj/boj2493.swift)
-  - BOJ 17298: 오큰수 - C++/Swift
+  - BOJ 17298: 오큰수 — [C++](./cpp/boj/boj17298.cpp), [Swift](./swift/boj/boj17298.swift)
 
 - Jul 8
   - BOJ 2293: 동전 1 — [Swift](./swift/boj/boj2293.swift)
@@ -1580,7 +1586,7 @@
   - BOJ 14888: 연산자 끼워넣기 — [Python](./python/boj/boj14888.py)
 
 - Jun 11
-  - BOJ 1946: 신입 사원 - C++
+  - BOJ 1946: 신입 사원 — [C++](./cpp/boj/boj1946.cpp)
 
 - Jun 8
   - BOJ 1715: 카드 정렬하기 — [Swift](./swift/boj/boj1715.swift)
@@ -1632,7 +1638,7 @@
 
 - May 26
   - BOJ 14425: 문자열 집합 — [Swift](./swift/boj/boj14425.swift)
-  - BOJ 17412: 단어 뒤집기2 - Swift
+  - BOJ 17413: 단어 뒤집기2 — [Swift](./swift/boj/boj17413.swift)
   - BOJ 11478: 서로 다른 부분 문자열의 개수 — [Python](./python/boj/boj11478.py)
 
 - May 25
@@ -1731,18 +1737,18 @@
 
 - Apr 26
   - Programmers: 행렬 테두리 회전하기 — [Swift](./swift/programmers/%E1%84%92%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%AF%20%E1%84%90%E1%85%A6%E1%84%83%E1%85%AE%E1%84%85%E1%85%B5%20%E1%84%92%E1%85%AC%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
-  - Programmers: 배달 — [Swift](./swift/programmers/%E1%84%87%E1%85%A2%E1%84%83%E1%85%A1%E1%86%AF.swift), [Swift](./swift/programmers/%E1%84%90%E1%85%A2%E1%86%A8%E1%84%87%E1%85%A2%20%E1%84%87%E1%85%A2%E1%84%83%E1%85%A1%E1%86%AF%E1%84%80%E1%85%AA%20%E1%84%89%E1%85%AE%E1%84%80%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers: 배달 — [Swift](./swift/programmers/%E1%84%87%E1%85%A2%E1%84%83%E1%85%A1%E1%86%AF.swift)
 
 - Apr 25
   - Programmers: 연속된 부분 수열의 합 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8%E1%84%83%E1%85%AC%E1%86%AB%20%E1%84%87%E1%85%AE%E1%84%87%E1%85%AE%E1%86%AB%20%E1%84%89%E1%85%AE%E1%84%8B%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%B4%20%E1%84%92%E1%85%A1%E1%86%B8.swift)
   - Programmers: [3차] 방금그곡 — [Swift](./swift/programmers/3%E1%84%8E%E1%85%A1%20%E1%84%87%E1%85%A1%E1%86%BC%E1%84%80%E1%85%B3%E1%86%B7%E1%84%80%E1%85%B3%E1%84%80%E1%85%A9%E1%86%A8.swift)
   - Programmers: 괄호 변환 — [Swift](./swift/programmers/%E1%84%80%E1%85%AA%E1%86%AF%E1%84%92%E1%85%A9%20%E1%84%87%E1%85%A7%E1%86%AB%E1%84%92%E1%85%AA%E1%86%AB.swift)
-  - BOJ2407: 조합 - Swift
+  - BOJ 2407: 조합 — [Python](./python/boj/boj2407.py)
 
 - Apr 24
   - Programmers: 두 큐 합 같게 만들기 — [Swift](./swift/programmers/%E1%84%83%E1%85%AE%20%E1%84%8F%E1%85%B2%20%E1%84%92%E1%85%A1%E1%86%B8%20%E1%84%80%E1%85%A1%E1%87%80%E1%84%80%E1%85%A6%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5.swift)
   - Programmers: 괄호 변환 — [Swift](./swift/programmers/%E1%84%80%E1%85%AA%E1%86%AF%E1%84%92%E1%85%A9%20%E1%84%87%E1%85%A7%E1%86%AB%E1%84%92%E1%85%AA%E1%86%AB.swift)
-  - Programmers: 택배상자 — [Swift](./swift/programmers/%E1%84%90%E1%85%A2%E1%86%A8%E1%84%87%E1%85%A2%E1%84%89%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A1.swift), [Swift](./swift/programmers/%E1%84%90%E1%85%A2%E1%86%A8%E1%84%87%E1%85%A2%20%E1%84%89%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A1%20%E1%84%81%E1%85%A5%E1%84%82%E1%85%A2%E1%84%80%E1%85%B5.swift)
+  - Programmers: 택배상자 — [Swift](./swift/programmers/%E1%84%90%E1%85%A2%E1%86%A8%E1%84%87%E1%85%A2%E1%84%89%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A1.swift)
   - BOJ 1339: 단어 수학 — [Swift](./swift/boj/boj1339.swift)
 
 - Apr 23
@@ -1755,7 +1761,7 @@
   - Programmers: 롤케이크 자르기 — [Swift](./swift/programmers/%E1%84%85%E1%85%A9%E1%86%AF%E1%84%8F%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8F%E1%85%B3%20%E1%84%8C%E1%85%A1%E1%84%85%E1%85%B3%E1%84%80%E1%85%B5.swift)
 
 - Apr 21
-  - Programmers: 소수 찾기 — [Swift](./swift/programmers/%E1%84%89%E1%85%A9%E1%84%89%E1%85%AE%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5%202.swift), [Swift](./swift/programmers/%E1%84%89%E1%85%A9%E1%84%89%E1%85%AE%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.swift)
+  - Programmers: 소수 찾기 — [Swift](./swift/programmers/%E1%84%89%E1%85%A9%E1%84%89%E1%85%AE%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.swift)
 
 - Apr 20
   - Programmers: 가장 큰 수 — [Swift](./swift/programmers/%E1%84%80%E1%85%A1%E1%84%8C%E1%85%A1%E1%86%BC%20%E1%84%8F%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE.swift)
@@ -1765,7 +1771,7 @@
   - Programmers: 뒤에 있는 큰 수 찾기 — [Swift](./swift/programmers/%E1%84%83%E1%85%B1%E1%84%8B%E1%85%A6%20%E1%84%8B%E1%85%B5%E1%86%BB%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%8F%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.swift)
   - Programmers: 2개 이하로 다른 비트 — [Swift](./swift/programmers/2%E1%84%80%E1%85%A2%20%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A1%E1%84%85%E1%85%A9%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AB%20%E1%84%87%E1%85%B5%E1%84%90%E1%85%B3.swift)
   - Programmers: 다리를 지나는 트럭 — [Swift](./swift/programmers/%E1%84%83%E1%85%A1%E1%84%85%E1%85%B5%E1%84%85%E1%85%B3%E1%86%AF%20%E1%84%8C%E1%85%B5%E1%84%82%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%A5%E1%86%A8.swift)
-  - BOJ 1011: Fly me to the Alpha Centauri - Swift
+  - BOJ 1011: Fly me to the Alpha Centauri — [Swift](./swift/boj/boj1011.swift)
   - BOJ 20928: 걷는 건 귀찮아 — [Swift](./swift/boj/boj20928.swift)
 
 - Apr 18
@@ -1791,7 +1797,7 @@
   - Programmers: 주차 요금 계산 — [Swift](./swift/programmers/%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1%20%E1%84%8B%E1%85%AD%E1%84%80%E1%85%B3%E1%86%B7%20%E1%84%80%E1%85%A8%E1%84%89%E1%85%A1%E1%86%AB.swift)
 
 - Apr 11
-  - Programmers: 할인 행사 — [Swift](./swift/programmers/%E1%84%8B%E1%85%B5%E1%84%86%E1%85%A9%E1%84%90%E1%85%B5%E1%84%8F%E1%85%A9%E1%86%AB%20%E1%84%92%E1%85%A1%E1%86%AF%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%92%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A1.swift), [Swift](./swift/programmers/%E1%84%92%E1%85%A1%E1%86%AF%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%92%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A1.swift)
+  - Programmers: 할인 행사 — [Swift](./swift/programmers/%E1%84%92%E1%85%A1%E1%86%AF%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%92%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A1.swift)
   - Programmers: [3차] 압축 — [Swift](./swift/programmers/3%E1%84%8E%E1%85%A1%20%E1%84%8B%E1%85%A1%E1%86%B8%E1%84%8E%E1%85%AE%E1%86%A8.swift)
   - Programmers: [3차] n진수 게임 — [Swift](./swift/programmers/3%E1%84%8E%E1%85%A1%20n%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%89%E1%85%AE%20%E1%84%80%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%B7.swift)
 
@@ -1873,7 +1879,7 @@
   - BOJ 11404: 플로이드 — [Swift](./swift/boj/boj11404.swift)
 
 - Mar 24
-  - BOJ 9251: LCS - Swift
+  - BOJ 9251: LCS — [Python](./python/boj/boj9251.py)
 
 - Mar 23
   - BOJ 1149: RGB거리 — [Swift](./swift/boj/boj1149.swift)
@@ -1916,7 +1922,7 @@
   - BOJ 2579: 계단 오르기 — [Swift](./swift/boj/boj2579.swift)
 
 - Mar 16
-  - BOJ 17219: 비밀번호 찾기 - Swift
+  - BOJ 17219: 비밀번호 찾기 — [Python](./python/boj/boj17219.py)
 
 - Mar 15
   - BOJ 9375: 패션왕 신해빈 — [Swift](./swift/boj/boj9375.swift)
@@ -1989,12 +1995,12 @@
 
 - Feb 28
   - BOJ 12738: 가장 긴 증가하는 부분 수열 3 — [C++](./cpp/boj/boj12738.cpp)
-  - BOJ 14002: 가장 긴 증가하는 부분 수열 4 - C++ LIS O(n²)
-  - BOJ 14003: 가장 긴 증가하는 부분 수열 5 - C++ LIS O(nlogn)
+  - BOJ 14002: 가장 긴 증가하는 부분 수열 4 (LIS O(n²)) — [C++](./cpp/boj/boj14002.cpp)
+  - BOJ 14003: 가장 긴 증가하는 부분 수열 5 (LIS O(nlogn)) — [C++](./cpp/boj/boj14003.cpp)
 
 - Feb 27
-  - BOJ 11053: 가장 긴 증가하는 부분 수열 - Swift LIS O(n²)
-  - BOJ 12015: 가장 긴 증가하는 부분 수열 2 - C++ LIS O(nlogn)
+  - BOJ 11053: 가장 긴 증가하는 부분 수열 (LIS O(n²)) — [Swift](./swift/boj/boj11053.swift)
+  - BOJ 12015: 가장 긴 증가하는 부분 수열 2 (LIS O(nlogn)) — [C++](./cpp/boj/boj12015.cpp)
 
 - Feb 26
   - BOJ 1932: 정수 삼각형 — [Swift](./swift/boj/boj1932.swift)
@@ -2067,7 +2073,7 @@
   - BOJ 1991: 트리 순회 — [Python](./python/boj/boj1991.py)
 
 - Feb 2
-  - BOJ 11725: 트리의 부모 찾기 — [Python](./python/boj/boj11725_list.py), [Python](./python/boj/boj11725_dict.py)
+  - BOJ 11725: 트리의 부모 찾기 — [Python](./python/boj/boj11725_dict.py), [Python](./python/boj/boj11725_list.py)
   - BOJ 14888: 연산자 끼워넣기 — [Python](./python/boj/boj14888.py)
 
 - Feb 1
@@ -2183,7 +2189,7 @@
   - BOJ 2178: 미로 탐색 — [Python](./python/boj/boj2178.py)
 
 - Nov 4
-  - Programmers 행렬의 곱셈 - Swift - Swift
+  - Programmers 행렬의 곱셈 — [Swift](./swift/programmers/%E1%84%92%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%B4%20%E1%84%80%E1%85%A9%E1%86%B8%E1%84%89%E1%85%A6%E1%86%B7.swift)
 
 </details>
 
@@ -2191,10 +2197,10 @@
   <summary><b>Oct</b></summary>
 
 - Oct 3
-  - Programmers 예상 대진표 - Swift - Swift
+  - Programmers 예상 대진표 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A8%E1%84%89%E1%85%A1%E1%86%BC%20%E1%84%83%E1%85%A2%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%91%E1%85%AD.swift)
 
 - Oct 2
-  - Programmers N개의 최소공배수 - Swift - Swift
+  - Programmers N개의 최소공배수 — [Swift](./swift/programmers/n%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B4%20%E1%84%8E%E1%85%AC%E1%84%89%E1%85%A9%E1%84%80%E1%85%A9%E1%86%BC%E1%84%87%E1%85%A2%E1%84%89%E1%85%AE.swift)
 
 </details>
 
@@ -2202,77 +2208,77 @@
   <summary><b>Sep</b></summary>
 
 - Sep 30
-  - Programmers 영어 끝말잇기 - Swift - Swift
-  - Programmers 짝지어 제거하기 - Swift - Swift
+  - Programmers 영어 끝말잇기 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%A5%20%E1%84%81%E1%85%B3%E1%87%80%E1%84%86%E1%85%A1%E1%86%AF%E1%84%8B%E1%85%B5%E1%86%BA%E1%84%80%E1%85%B5.swift)
+  - Programmers 짝지어 제거하기 — [Swift](./swift/programmers/%E1%84%8D%E1%85%A1%E1%86%A8%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%A5%20%E1%84%8C%E1%85%A6%E1%84%80%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
 
 - Sep 29
   - BOJ 4530: 재미있는 숫자 — [C++](./cpp/boj/boj4530.cpp)
 
 - Sep 28
-  - Programmers 카펫 - Swift - Swift
+  - Programmers 카펫 — [Swift](./swift/programmers/%E1%84%8F%E1%85%A1%E1%84%91%E1%85%A6%E1%86%BA.swift)
 
 - Sep 27
-  - Programmers 이진 변환 반복하기 - Swift - Swift
-  - Programmers 최솟값 만들기 - Swift - Swift
-  - Programmers 올바른 괄호 - Swift - Swift
-  - Programmers 피보나치 수 - Swift - Swift
-  - Programmers 다음 큰 숫자 - Swift - Swift
+  - Programmers 이진 변환 반복하기 — [Swift](./swift/programmers/%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5%E1%86%AB%20%E1%84%87%E1%85%A7%E1%86%AB%E1%84%92%E1%85%AA%E1%86%AB%20%E1%84%87%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%86%A8%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 최솟값 만들기 — [Swift](./swift/programmers/%E1%84%8E%E1%85%AC%E1%84%89%E1%85%A9%E1%86%BA%E1%84%80%E1%85%A1%E1%86%B9%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5.swift)
+  - Programmers 올바른 괄호 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A9%E1%86%AF%E1%84%87%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AB%20%E1%84%80%E1%85%AA%E1%86%AF%E1%84%92%E1%85%A9.swift)
+  - Programmers 피보나치 수 — [Swift](./swift/programmers/%E1%84%91%E1%85%B5%E1%84%87%E1%85%A9%E1%84%82%E1%85%A1%E1%84%8E%E1%85%B5%20%E1%84%89%E1%85%AE.swift)
+  - Programmers 다음 큰 숫자 — [Swift](./swift/programmers/%E1%84%83%E1%85%A1%E1%84%8B%E1%85%B3%E1%86%B7%20%E1%84%8F%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE%E1%86%BA%E1%84%8C%E1%85%A1.swift)
 
 - Sep 26
-  - Programmers 신고 결과 받기 - Swift ▲ - Swift
-  - Programmers 최댓값과 최솟값 - Swift - Swift
-  - Programmers JadenCase 문자열 만들기 - Swift - Swift
+  - Programmers 신고 결과 받기 — [Swift](./swift/programmers/%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9%20%E1%84%80%E1%85%A7%E1%86%AF%E1%84%80%E1%85%AA%20%E1%84%87%E1%85%A1%E1%86%AE%E1%84%80%E1%85%B5.swift)
+  - Programmers 최댓값과 최솟값 — [Swift](./swift/programmers/%E1%84%8E%E1%85%AC%E1%84%83%E1%85%A2%E1%86%BA%E1%84%80%E1%85%A1%E1%86%B9%E1%84%80%E1%85%AA%20%E1%84%8E%E1%85%AC%E1%84%89%E1%85%A9%E1%86%BA%E1%84%80%E1%85%A1%E1%86%B9.swift)
+  - Programmers JadenCase 문자열 만들기 — [Swift](./swift/programmers/jadencase%20%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5.swift)
 
 - Sep 25
-  - Programmers 크레인 인형뽑기 게임 - Swift - Swift
-  - Programmers 신규 아이디 추천 - Swift ▲ - Swift
-  - Programmers 성격 유형 검사하기 - Swift - Swift
+  - Programmers 크레인 인형뽑기 게임 — [Swift](./swift/programmers/%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%BC%E1%84%88%E1%85%A9%E1%86%B8%E1%84%80%E1%85%B5%20%E1%84%80%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%B7.swift)
+  - Programmers 신규 아이디 추천 — [Swift](./swift/programmers/%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%B2%20%E1%84%8B%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B5%20%E1%84%8E%E1%85%AE%E1%84%8E%E1%85%A5%E1%86%AB.swift)
+  - Programmers 성격 유형 검사하기 — [Swift](./swift/programmers/%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%A7%E1%86%A8%20%E1%84%8B%E1%85%B2%E1%84%92%E1%85%A7%E1%86%BC%20%E1%84%80%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A1%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
 
 - Sep 24
-  - Programmers 키패드 누르기 - Swift - Swift
+  - Programmers 키패드 누르기 — [Swift](./swift/programmers/%E1%84%8F%E1%85%B5%E1%84%91%E1%85%A2%E1%84%83%E1%85%B3%20%E1%84%82%E1%85%AE%E1%84%85%E1%85%B3%E1%84%80%E1%85%B5.swift)
 
 - Sep 22
-  - Programmers 다트 게임 - Swift - Swift
-  - Programmers 로또의 최고 순위와 최저 순위 - Swift - Swift
-  - Programmers 체육복 - Swift ▲ - Swift
+  - Programmers 다트 게임 — [Swift](./swift/programmers/%E1%84%83%E1%85%A1%E1%84%90%E1%85%B3%20%E1%84%80%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%B7.swift)
+  - Programmers 로또의 최고 순위와 최저 순위 — [Swift](./swift/programmers/%E1%84%85%E1%85%A9%E1%84%84%E1%85%A9%E1%84%8B%E1%85%B4%20%E1%84%8E%E1%85%AC%E1%84%80%E1%85%A9%20%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%E1%84%8B%E1%85%AA%20%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%A5%20%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1.swift)
+  - Programmers 체육복 — [Swift](./swift/programmers/%E1%84%8E%E1%85%A6%E1%84%8B%E1%85%B2%E1%86%A8%E1%84%87%E1%85%A9%E1%86%A8.swift)
 
 - Sep 21
-  - Programmers 실패율 - Swift - Swift
+  - Programmers 실패율 — [Swift](./swift/programmers/%E1%84%89%E1%85%B5%E1%86%AF%E1%84%91%E1%85%A2%E1%84%8B%E1%85%B2%E1%86%AF.swift)
 
 - Sep 20
   - BOJ 10816: 숫자 카드 2 — [C++](./cpp/boj/boj10816.cpp)
 
 - Sep 19
-  - Programmers 예산 - Swift - Swift
-  - Programmers 3진법 뒤집기 - Swift - Swift
-  - Programmers 최소직사각형 - Swift - Swift
-  - Programmers 숫자 문자열과 영단어 - Swift - Swift
-  - Programmers 두개 뽑아서 더하기 - Swift - Swift
-  - Programmers 2016년 - Swift - Swift
-  - Programmers 모의고사 - Swift - Swift
-  - Programmers 소수 만들기 - Swift - Swift
+  - Programmers 예산 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A8%E1%84%89%E1%85%A1%E1%86%AB.swift)
+  - Programmers 3진법 뒤집기 — [Swift](./swift/programmers/3%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%87%E1%85%A5%E1%86%B8%20%E1%84%83%E1%85%B1%E1%84%8C%E1%85%B5%E1%86%B8%E1%84%80%E1%85%B5.swift)
+  - Programmers 최소직사각형 — [Swift](./swift/programmers/%E1%84%8E%E1%85%AC%E1%84%89%E1%85%A9%E1%84%8C%E1%85%B5%E1%86%A8%E1%84%89%E1%85%A1%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A7%E1%86%BC.swift)
+  - Programmers 숫자 문자열과 영단어 — [Swift](./swift/programmers/%E1%84%89%E1%85%AE%E1%86%BA%E1%84%8C%E1%85%A1%20%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%E1%84%80%E1%85%AA%20%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%83%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A5.swift)
+  - Programmers 두개 뽑아서 더하기 — [Swift](./swift/programmers/%E1%84%83%E1%85%AE%20%E1%84%80%E1%85%A2%20%E1%84%88%E1%85%A9%E1%86%B8%E1%84%8B%E1%85%A1%E1%84%89%E1%85%A5%20%E1%84%83%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 2016년 — [Swift](./swift/programmers/2016%E1%84%82%E1%85%A7%E1%86%AB.swift)
+  - Programmers 모의고사 — [Swift](./swift/programmers/%E1%84%86%E1%85%A9%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A9%E1%84%89%E1%85%A1.swift)
+  - Programmers 소수 만들기 — [Swift](./swift/programmers/%E1%84%89%E1%85%A9%E1%84%89%E1%85%AE%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5.swift)
 
 - Sep 18
-  - Programmers 정수 내림차순으로 배치하기 - Swift - Swift
-  - Programmers 하샤드 수 - Swift - Swift
-  - Programmers x만큼 간격이 있는 n개의 숫자 - Swift - Swift
-  - Programmers 콜라츠 추측 - Swift - Swift
-  - Programmers 핸드폰 번호 가리기 - Swift - Swift
-  - Programmers 제일 작은 수 제거하기 - Swift - Swift
-  - Programmers 음양 더하기 - Swift - Swift
-  - Programmers 없는 숫자 더하기 - Swift - Swift
-  - Programmers 내적 - Swift - Swift
-  - Programmers 약수의 개수와 덧셈 - Swift - Swift
-  - Programmers 행렬의 덧셈 - Swift - Swift
-  - Programmers 직사각형 별찍기 - Swift - Swift
-  - Programmers 최대공약수와 최소공배수 - Swift - Swift
+  - Programmers 정수 내림차순으로 배치하기 — [Swift](./swift/programmers/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%AE%20%E1%84%82%E1%85%A2%E1%84%85%E1%85%B5%E1%86%B7%E1%84%8E%E1%85%A1%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9%20%E1%84%87%E1%85%A2%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 하샤드 수 — [Swift](./swift/programmers/%E1%84%92%E1%85%A1%E1%84%89%E1%85%A3%E1%84%83%E1%85%B3%20%E1%84%89%E1%85%AE.swift)
+  - Programmers x만큼 간격이 있는 n개의 숫자 — [Swift](./swift/programmers/x%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8F%E1%85%B3%E1%86%B7%20%E1%84%80%E1%85%A1%E1%86%AB%E1%84%80%E1%85%A7%E1%86%A8%E1%84%8B%E1%85%B5%20%E1%84%8B%E1%85%B5%E1%86%BB%E1%84%82%E1%85%B3%E1%86%AB%20n%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B4%20%E1%84%89%E1%85%AE%E1%86%BA%E1%84%8C%E1%85%A1.swift)
+  - Programmers 콜라츠 추측 — [Swift](./swift/programmers/%E1%84%8F%E1%85%A9%E1%86%AF%E1%84%85%E1%85%A1%E1%84%8E%E1%85%B3%20%E1%84%8E%E1%85%AE%E1%84%8E%E1%85%B3%E1%86%A8.swift)
+  - Programmers 핸드폰 번호 가리기 — [Swift](./swift/programmers/%E1%84%92%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B3%E1%84%91%E1%85%A9%E1%86%AB%20%E1%84%87%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A9%20%E1%84%80%E1%85%A1%E1%84%85%E1%85%B5%E1%84%80%E1%85%B5.swift)
+  - Programmers 제일 작은 수 제거하기 — [Swift](./swift/programmers/%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%AF%20%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE%20%E1%84%8C%E1%85%A6%E1%84%80%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 음양 더하기 — [Swift](./swift/programmers/%E1%84%8B%E1%85%B3%E1%86%B7%E1%84%8B%E1%85%A3%E1%86%BC%20%E1%84%83%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 없는 숫자 더하기 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A5%E1%86%B9%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE%E1%86%BA%E1%84%8C%E1%85%A1%20%E1%84%83%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 내적 — [Swift](./swift/programmers/%E1%84%82%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%A8.swift)
+  - Programmers 약수의 개수와 덧셈 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A3%E1%86%A8%E1%84%89%E1%85%AE%E1%84%8B%E1%85%B4%20%E1%84%80%E1%85%A2%E1%84%89%E1%85%AE%E1%84%8B%E1%85%AA%20%E1%84%83%E1%85%A5%E1%86%BA%E1%84%89%E1%85%A6%E1%86%B7.swift)
+  - Programmers 행렬의 덧셈 — [Swift](./swift/programmers/%E1%84%92%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%B4%20%E1%84%83%E1%85%A5%E1%86%BA%E1%84%89%E1%85%A6%E1%86%B7.swift)
+  - Programmers 직사각형 별찍기 — [Swift](./swift/programmers/%E1%84%8C%E1%85%B5%E1%86%A8%E1%84%89%E1%85%A1%E1%84%80%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A7%E1%86%BC%20%E1%84%87%E1%85%A7%E1%86%AF%E1%84%8D%E1%85%B5%E1%86%A8%E1%84%80%E1%85%B5.swift)
+  - Programmers 최대공약수와 최소공배수 — [Swift](./swift/programmers/%E1%84%8E%E1%85%AC%E1%84%83%E1%85%A2%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%A3%E1%86%A8%E1%84%89%E1%85%AE%E1%84%8B%E1%85%AA%20%E1%84%8E%E1%85%AC%E1%84%89%E1%85%A9%E1%84%80%E1%85%A9%E1%86%BC%E1%84%87%E1%85%A2%E1%84%89%E1%85%AE.swift)
 
 - Sep 16
-  - Programmers 정수 제곱근 판별 - Swift - Swift
+  - Programmers 정수 제곱근 판별 — [Swift](./swift/programmers/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%AE%20%E1%84%8C%E1%85%A6%E1%84%80%E1%85%A9%E1%86%B8%E1%84%80%E1%85%B3%E1%86%AB%20%E1%84%91%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A7%E1%86%AF.swift)
 
 - Sep 15
-  - Programmers 짝수와 홀수 - Swift - Swift
-  - Programmers 평균 구하기 - Swift - Swift
+  - Programmers 짝수와 홀수 — [Swift](./swift/programmers/%E1%84%8D%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE%E1%84%8B%E1%85%AA%20%E1%84%92%E1%85%A9%E1%86%AF%E1%84%89%E1%85%AE.swift)
+  - Programmers 평균 구하기 — [Swift](./swift/programmers/%E1%84%91%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B2%E1%86%AB%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
 
 </details>
 
@@ -2280,29 +2286,29 @@
   <summary><b>Aug</b></summary>
 
 - Aug 7
-  - Programmers 자연수 뒤집어 배열로 만들기 - Swift - Swift
-  - Programmers 자릿수 더하기 - Swift - Swift
-  - Programmers 이상한 문자 만들기 - Swift - Swift
+  - Programmers 자연수 뒤집어 배열로 만들기 — [Swift](./swift/programmers/%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%AE%20%E1%84%83%E1%85%B1%E1%84%8C%E1%85%B5%E1%86%B8%E1%84%8B%E1%85%A5%20%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF%E1%84%85%E1%85%A9%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5.swift)
+  - Programmers 자릿수 더하기 — [Swift](./swift/programmers/%E1%84%8C%E1%85%A1%E1%84%85%E1%85%B5%E1%86%BA%E1%84%89%E1%85%AE%20%E1%84%83%E1%85%A5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 이상한 문자 만들기 — [Swift](./swift/programmers/%E1%84%8B%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5.swift)
 
 - Aug 5
-  - Programmers 약수의 합 - Swift - Swift
-  - Programmers 시저 암호 - Swift - Swift
-  - Programmers 수박수박수박수박수박수? - Swift - Swift
-  - Programmers 문자열을 정수로 바꾸기 - Swift - Swift
+  - Programmers 약수의 합 — [Swift](./swift/programmers/%E1%84%8B%E1%85%A3%E1%86%A8%E1%84%89%E1%85%AE%E1%84%8B%E1%85%B4%20%E1%84%92%E1%85%A1%E1%86%B8.swift)
+  - Programmers 시저 암호 — [Swift](./swift/programmers/%E1%84%89%E1%85%B5%E1%84%8C%E1%85%A5%20%E1%84%8B%E1%85%A1%E1%86%B7%E1%84%92%E1%85%A9.swift)
+  - Programmers 수박수박수박수박수박수? — [Swift](./swift/programmers/%E1%84%89%E1%85%AE%E1%84%87%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE%E1%84%87%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE%E1%84%87%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE%E1%84%87%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE%E1%84%87%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE.swift)
+  - Programmers 문자열을 정수로 바꾸기 — [Swift](./swift/programmers/%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%AF%20%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%AE%E1%84%85%E1%85%A9%20%E1%84%87%E1%85%A1%E1%84%81%E1%85%AE%E1%84%80%E1%85%B5.swift)
 
 - Aug 4
-  - Programmers 소수 찾기 - Swift - Swift
-  - Programmers 서울에서 김서방 찾기 - Swift - Swift
-  - Programmers 문자열 다루기 기본 - Swift - Swift
-  - Programmers 문자열 내림차순으로 배치하기 - Swift - Swift
-  - Programmers 문자열 내 p와 y의 개수 - Swift - Swift
-  - Programmers 문자열 내 마음대로 정렬하기 - Swift - Swift
+  - Programmers 소수 찾기 — [Swift](./swift/programmers/%E1%84%89%E1%85%A9%E1%84%89%E1%85%AE%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.swift)
+  - Programmers 서울에서 김서방 찾기 — [Swift](./swift/programmers/%E1%84%89%E1%85%A5%E1%84%8B%E1%85%AE%E1%86%AF%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5%20%E1%84%80%E1%85%B5%E1%86%B7%E1%84%89%E1%85%A5%E1%84%87%E1%85%A1%E1%86%BC%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.swift)
+  - Programmers 문자열 다루기 기본 — [Swift](./swift/programmers/%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%AE%E1%84%80%E1%85%B5%20%E1%84%80%E1%85%B5%E1%84%87%E1%85%A9%E1%86%AB.swift)
+  - Programmers 문자열 내림차순으로 배치하기 — [Swift](./swift/programmers/%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%82%E1%85%A2%E1%84%85%E1%85%B5%E1%86%B7%E1%84%8E%E1%85%A1%E1%84%89%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9%20%E1%84%87%E1%85%A2%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
+  - Programmers 문자열 내 p와 y의 개수 — [Swift](./swift/programmers/%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%82%E1%85%A2%20p%E1%84%8B%E1%85%AA%20y%E1%84%8B%E1%85%B4%20%E1%84%80%E1%85%A2%E1%84%89%E1%85%AE.swift)
+  - Programmers 문자열 내 마음대로 정렬하기 — [Swift](./swift/programmers/%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%A7%E1%86%AF%20%E1%84%82%E1%85%A2%20%E1%84%86%E1%85%A1%E1%84%8B%E1%85%B3%E1%86%B7%E1%84%83%E1%85%A2%E1%84%85%E1%85%A9%20%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%85%E1%85%A7%E1%86%AF%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
 
 - Aug 3
-  - Programmers 두 정수 사이의 합 - Swift - Swift
+  - Programmers 두 정수 사이의 합 — [Swift](./swift/programmers/%E1%84%83%E1%85%AE%20%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%AE%20%E1%84%89%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%B4%20%E1%84%92%E1%85%A1%E1%86%B8.swift)
 
 - Aug 2
-  - Programmers 나누어 떨어지는 숫자 배열 - Swift - Swift
+  - Programmers 나누어 떨어지는 숫자 배열 — [Swift](./swift/programmers/%E1%84%82%E1%85%A1%E1%84%82%E1%85%AE%E1%84%8B%E1%85%A5%20%E1%84%84%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%A5%E1%84%8C%E1%85%B5%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE%E1%86%BA%E1%84%8C%E1%85%A1%20%E1%84%87%E1%85%A2%E1%84%8B%E1%85%A7%E1%86%AF.swift)
 
 </details>
 
@@ -2310,12 +2316,12 @@
   <summary><b>Jul</b></summary>
 
 - Jul 27
-  - Programmers 가운데 글자 가져오기 - Swift - Swift
+  - Programmers 가운데 글자 가져오기 — [Swift](./swift/programmers/%E1%84%80%E1%85%A1%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%83%E1%85%A6%20%E1%84%80%E1%85%B3%E1%86%AF%E1%84%8C%E1%85%A1%20%E1%84%80%E1%85%A1%E1%84%8C%E1%85%A7%E1%84%8B%E1%85%A9%E1%84%80%E1%85%B5.swift)
 
 - Jul 26
-  - Programmers 비밀 지도 - Swift - Swift
-  - Programmers 나머지가 1이 되는 수 찾기 - Swift - Swift
-  - Programmers 부족한 금액 계산하기 - Swift - Swift
+  - Programmers 비밀 지도 — [Swift](./swift/programmers/%E1%84%87%E1%85%B5%E1%84%86%E1%85%B5%E1%86%AF%E1%84%8C%E1%85%B5%E1%84%83%E1%85%A9.swift)
+  - Programmers 나머지가 1이 되는 수 찾기 — [Swift](./swift/programmers/%E1%84%82%E1%85%A1%E1%84%86%E1%85%A5%E1%84%8C%E1%85%B5%E1%84%80%E1%85%A1%201%E1%84%8B%E1%85%B5%20%E1%84%83%E1%85%AC%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%89%E1%85%AE%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.swift)
+  - Programmers 부족한 금액 계산하기 — [Swift](./swift/programmers/%E1%84%87%E1%85%AE%E1%84%8C%E1%85%A9%E1%86%A8%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%80%E1%85%B3%E1%86%B7%E1%84%8B%E1%85%A2%E1%86%A8%20%E1%84%80%E1%85%A8%E1%84%89%E1%85%A1%E1%86%AB%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.swift)
 
 - Jul 24
   - BOJ 10986: 나머지 합 — [Python](./python/boj/boj10986.py)
