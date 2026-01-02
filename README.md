@@ -7,6 +7,9 @@
 <details>
   <summary><b>Jan</b></summary>
 
+- Jan 2
+  - LeetCode 1796: Second Largest Digit in a String — [Swift](./swift/leetcode/leetcode1796.swift)
+
 - Jan 1
   - LeetCode 278: First Bad Version — [Python](./python/leetcode/leetcode278.py)
 
