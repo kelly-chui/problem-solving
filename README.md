@@ -7,8 +7,11 @@
 <details>
   <summary><b>Nov</b></summary>
 
+- Nov 27
+  - LeetCode 3946: Maximum Number of Items From Sale I — [Swift](./swift/leetcode/leetcode3946.swift)
+
 - Nov 26
-  - LeetCode 3360: Stone Removal Game - Python
+  - LeetCode 3360: Stone Removal Game — [Python](./python/leetcode/leetcode3360.py)
 
 - Nov 25 
   - LeetCode 3934: Smallest Unique Subarray — [Python](./python/leetcode/leetcode3934.py)
