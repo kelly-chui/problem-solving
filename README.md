@@ -7,6 +7,9 @@
 <details>
   <summary><b>Nov</b></summary>
 
+- Nov 28
+  - LeetCode 3947: Maximum Number of Items From Sale II - Swift
+
 - Nov 27
   - LeetCode 3946: Maximum Number of Items From Sale I — [Swift](./swift/leetcode/leetcode3946.swift)
 
