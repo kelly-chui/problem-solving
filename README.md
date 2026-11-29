@@ -7,8 +7,11 @@
 <details>
   <summary><b>Nov</b></summary>
 
+- Nov 29
+  - LeetCode 2076: Process Restricted Friend Requests — [Python](./python/leetcode/leetcode2076.py)
+
 - Nov 28
-  - LeetCode 3947: Maximum Number of Items From Sale II - Swift
+  - LeetCode 3947: Maximum Number of Items From Sale II — [Swift](./swift/leetcode/leetcode3947.swift)
 
 - Nov 27
   - LeetCode 3946: Maximum Number of Items From Sale I — [Swift](./swift/leetcode/leetcode3946.swift)
