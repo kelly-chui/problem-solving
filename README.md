@@ -7,6 +7,9 @@
 <details>
   <summary><b>Nov</b></summary>
 
+- Nov 30
+  - LeetCode 1357: Apply Discount Every n Orders — [Swift](./swift/leetcode/leetcode1357.swift)
+
 - Nov 29
   - LeetCode 2076: Process Restricted Friend Requests — [Python](./python/leetcode/leetcode2076.py)
 
