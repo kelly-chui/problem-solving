@@ -5,6 +5,14 @@
 ## 2026
 
 <details>
+  <summary><b>Dec</b></summary>
+
+- Dec 1
+  - LeetCode 1201: Ugly Number III — [Python](./python/leetcode/leetcode1201.py)
+
+</details>
+
+<details>
   <summary><b>Nov</b></summary>
 
 - Nov 30
