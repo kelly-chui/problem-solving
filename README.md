@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 2
+  - LeetCode 1202: Smallest String With Swaps — [Swift](./swift/leetcode/leetcode1202.swift)
+
 - Dec 1
   - LeetCode 1201: Ugly Number III — [Python](./python/leetcode/leetcode1201.py)
 
