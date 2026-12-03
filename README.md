@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 3
+  - LeetCode 1203: Sort Items by Groups Respecting Dependencies - Python
+
 - Dec 2
   - LeetCode 1202: Smallest String With Swaps — [Swift](./swift/leetcode/leetcode1202.swift)
 
