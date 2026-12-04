@@ -7,8 +7,11 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 4
+  - LeetCode 3884: First Matching Character Form Both Ends — [Swift](./swift/leetcode/leetcode3884.swift)
+
 - Dec 3
-  - LeetCode 1203: Sort Items by Groups Respecting Dependencies - Python
+  - LeetCode 1203: Sort Items by Groups Respecting Dependencies — [Python](./python/leetcode/leetcode1203.py)
 
 - Dec 2
   - LeetCode 1202: Smallest String With Swaps — [Swift](./swift/leetcode/leetcode1202.swift)
