@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 5
+  - LeetCode 3561: Resulting String After Adjacent Removals — [Python](./python/leetcode/leetcode3561.py)
+
 - Dec 4
   - LeetCode 3884: First Matching Character Form Both Ends — [Swift](./swift/leetcode/leetcode3884.swift)
 
