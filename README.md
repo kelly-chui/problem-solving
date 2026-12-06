@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 6
+  - LeetCode 2097: Valid Arrangement of Pairs — [Python](./python/leetcode/leetcode2097.py)
+
 - Dec 5
   - LeetCode 3561: Resulting String After Adjacent Removals — [Python](./python/leetcode/leetcode3561.py)
 
