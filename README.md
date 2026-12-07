@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 7
+  - LeetCode 2086: Minimum Number of Food Buckets to Feed the Hamsters - Python
+
 - Dec 6
   - LeetCode 2097: Valid Arrangement of Pairs — [Python](./python/leetcode/leetcode2097.py)
 
