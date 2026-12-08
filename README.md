@@ -7,8 +7,11 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 8
+  - LeetCode 2256: Minimum Average Difference — [Python](./python/leetcode/leetcode2256.py)
+
 - Dec 7
-  - LeetCode 2086: Minimum Number of Food Buckets to Feed the Hamsters - Python
+  - LeetCode 2086: Minimum Number of Food Buckets to Feed the Hamsters — [Python](./python/leetcode/leetcode2086.py)
 
 - Dec 6
   - LeetCode 2097: Valid Arrangement of Pairs — [Python](./python/leetcode/leetcode2097.py)
