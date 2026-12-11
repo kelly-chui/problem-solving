@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 11
+  - LeetCode 3983: Subsequence After One Replacement — [Swift](./swift/leetcode/leetcode3983.swift)
+
 - Dec 8
   - LeetCode 2256: Minimum Average Difference — [Python](./python/leetcode/leetcode2256.py)
 
