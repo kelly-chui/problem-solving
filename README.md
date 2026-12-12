@@ -7,6 +7,10 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 12
+  - LeetCode 2295: Replace Elements in an Array — [Python](./python/leetcode/leetcode2295.py)
+  - LeetCode 3732: Maximum Product of Three Elements After One Replacement — [Swift](./swift/leetcode/leetcode3732.swift)
+
 - Dec 11
   - LeetCode 3983: Subsequence After One Replacement — [Swift](./swift/leetcode/leetcode3983.swift)
 
