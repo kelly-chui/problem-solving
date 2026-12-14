@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 14
+  - LeetCode 2088: Count Fertile Pyramids in a Land — [Python](./python/leetcode/leetcode2088.py)
+
 - Dec 12
   - LeetCode 2295: Replace Elements in an Array — [Python](./python/leetcode/leetcode2295.py)
   - LeetCode 3732: Maximum Product of Three Elements After One Replacement — [Swift](./swift/leetcode/leetcode3732.swift)
