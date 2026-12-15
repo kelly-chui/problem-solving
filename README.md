@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 15
+  - LeetCode 1992: Find All Groups of Farmland — [Swift](./swift/leetcode/leetcode1992.swift)
+
 - Dec 14
   - LeetCode 2088: Count Fertile Pyramids in a Land — [Python](./python/leetcode/leetcode2088.py)
 
