@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 16
+  - LeetCode 3738: Longest Non-Decreasing Subarray After Replacing at Most One Element — [Python](./python/leetcode/leetcode3738.py)
+
 - Dec 15
   - LeetCode 1992: Find All Groups of Farmland — [Swift](./swift/leetcode/leetcode1992.swift)
 
