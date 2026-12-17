@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 17
+  - LeetCode 3872: Longest Arithmetic Sequence After Changing At Most One Element — [Swift](./swift/leetcode/leetcode3872.swift)
+
 - Dec 16
   - LeetCode 3738: Longest Non-Decreasing Subarray After Replacing at Most One Element — [Python](./python/leetcode/leetcode3738.py)
 
