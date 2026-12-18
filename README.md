@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 18
+  - LeetCode 3500: Minimum Cost to Divide Array Into Subarrays — [Python](./python/leetcode/leetcode3500.py)
+
 - Dec 17
   - LeetCode 3872: Longest Arithmetic Sequence After Changing At Most One Element — [Swift](./swift/leetcode/leetcode3872.swift)
 
