@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 19
+  - LeetCode 1961: Check If String Is a Prefix of Array — [Swift](./swift/leetcode/leetcode1961.swift)
+
 - Dec 18
   - LeetCode 3500: Minimum Cost to Divide Array Into Subarrays — [Python](./python/leetcode/leetcode3500.py)
 
