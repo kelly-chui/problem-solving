@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 20
+  - LeetCode 2104: Sum of Subarray Ranges - Python
+
 - Dec 19
   - LeetCode 1961: Check If String Is a Prefix of Array — [Swift](./swift/leetcode/leetcode1961.swift)
 
