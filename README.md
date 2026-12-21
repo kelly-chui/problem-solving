@@ -7,8 +7,11 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 21
+  - LeetCode 2060: Check if an Original String Exists Given Two Encoded Strings — [Python](./python/leetcode/leetcode2060.py)
+
 - Dec 20
-  - LeetCode 2104: Sum of Subarray Ranges - Python
+  - LeetCode 2104: Sum of Subarray Ranges — [Python](./python/leetcode/leetcode2104.py)
 
 - Dec 19
   - LeetCode 1961: Check If String Is a Prefix of Array — [Swift](./swift/leetcode/leetcode1961.swift)
