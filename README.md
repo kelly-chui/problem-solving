@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 22
+  - LeetCode 3545: Minimum Deletions for At Most K Distinct Characters — [Swift](./swift/leetcode/leetcode3545.swift)
+
 - Dec 21
   - LeetCode 2060: Check if an Original String Exists Given Two Encoded Strings — [Python](./python/leetcode/leetcode2060.py)
 
