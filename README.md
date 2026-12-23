@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 23
+  - LeetCode 2262: Total Appeal of A String — [Python](./python/leetcode/leetcode2262.py)
+
 - Dec 22
   - LeetCode 3545: Minimum Deletions for At Most K Distinct Characters — [Swift](./swift/leetcode/leetcode3545.swift)
 
