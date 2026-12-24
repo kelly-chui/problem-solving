@@ -7,6 +7,10 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 24
+  - LeetCode 319: Bulb Switcher — [Swift](./swift/leetcode/leetcode319.swift)
+  - SW Expert Academy 1859: 백만 장자 프로젝트 - [C++](./cpp/swexpertacademy/sea1859.cpp)
+
 - Dec 23
   - LeetCode 2262: Total Appeal of A String — [Python](./python/leetcode/leetcode2262.py)
 
