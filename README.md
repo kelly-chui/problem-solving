@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 25
+  - LeetCode 672: Bulb Switcher II — [Python](./python/leetcode/leetcode672.py)
+
 - Dec 24
   - LeetCode 319: Bulb Switcher — [Swift](./swift/leetcode/leetcode319.swift)
   - SW Expert Academy 1859: 백만 장자 프로젝트 - [C++](./cpp/swexpertacademy/sea1859.cpp)
