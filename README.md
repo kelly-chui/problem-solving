@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 26
+  - LeetCode 3842: Toggle light Bulbs — [Python](./python/leetcode/leetcode3842.py)
+
 - Dec 25
   - LeetCode 672: Bulb Switcher II — [Python](./python/leetcode/leetcode672.py)
 
