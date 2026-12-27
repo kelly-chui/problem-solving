@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 27
+  - LeetCode 3894: Traffic Signal Color - Swift
+
 - Dec 26
   - LeetCode 3842: Toggle light Bulbs — [Python](./python/leetcode/leetcode3842.py)
 
