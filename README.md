@@ -7,8 +7,11 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 28
+  - LeetCode 3964: Minimum Lights to Illuminate a Road — [Swift](./swift/leetcode/leetcode3964.swift)
+
 - Dec 27
-  - LeetCode 3894: Traffic Signal Color - Swift
+  - LeetCode 3894: Traffic Signal Color — [Swift](./swift/leetcode/leetcode3894.swift)
 
 - Dec 26
   - LeetCode 3842: Toggle light Bulbs — [Python](./python/leetcode/leetcode3842.py)
