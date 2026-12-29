@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 29
+  - LeetCode 3530: Maximum Profit from Valid Topological Order in DAG — [Python](./python/leetcode/leetcode3530.py)
+
 - Dec 28
   - LeetCode 3964: Minimum Lights to Illuminate a Road — [Swift](./swift/leetcode/leetcode3964.swift)
 
