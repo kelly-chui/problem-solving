@@ -7,6 +7,9 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 30
+  - LeetCode 2053: Kth Distinct String in an Array — [Swift](./swift/leetcode/leetcode2053.swift)
+
 - Dec 29
   - LeetCode 3530: Maximum Profit from Valid Topological Order in DAG — [Python](./python/leetcode/leetcode3530.py)
 
