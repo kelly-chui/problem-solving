@@ -10,6 +10,15 @@
 - Dec 31
   - LeetCode 5: Longest Palindromic Substring — [Python](./python/leetcode/leetcode5.py)
   - LeetCode 1791: Find Center of Star Graph — [Swift](./swift/leetcode/leetcode1791.swift)
+  - SW Expert Academy 2063: 중간값 찾기 — [C++](./cpp/swexpertacademy/swea2063.cpp)
+  - SW Expert Academy 2058: 자릿수 더하기 — [C++](./cpp/swexpertacademy/swea2058.cpp)
+  - SW Expert Academy 1936: 1대1 가위바위보 — [C++](./cpp/swexpertacademy/swea1936.cpp)
+  - SW Expert Academy 1961: 숫자 배열 회전 — [C++](./cpp/swexpertacademy/swea1961.cpp)
+  - SW Expert Academy 1959: 두 개의 숫자열 — [C++](./cpp/swexpertacademy/swea1959.cpp)
+  - SW Expert Academy 12712: 파리퇴치3 — [C++](./cpp/swexpertacademy/swea12712.cpp)
+  - SW Expert Academy 4193: 수영대회 결승전 — [C++](./cpp/swexpertacademy/swea4193.cpp)
+  - SW Expert Academy 1868: 파핑파핑 지뢰찾기 — [C++](./cpp/swexpertacademy/swea1868.cpp)
+  - SW Expert Academy 1486: 장훈이의 높은 선반 — [C++](./cpp/swexpertacademy/swea1486.cpp)
 
 - Dec 30
   - LeetCode 2053: Kth Distinct String in an Array — [Swift](./swift/leetcode/leetcode2053.swift)
