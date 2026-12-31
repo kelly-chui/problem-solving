@@ -7,6 +7,10 @@
 <details>
   <summary><b>Dec</b></summary>
 
+- Dec 31
+  - LeetCode 5: Longest Palindromic Substring — [Python](./python/leetcode/leetcode5.py)
+  - LeetCode 1791: Find Center of Star Graph — [Swift](./swift/leetcode/leetcode1791.swift)
+
 - Dec 30
   - LeetCode 2053: Kth Distinct String in an Array — [Swift](./swift/leetcode/leetcode2053.swift)
 
