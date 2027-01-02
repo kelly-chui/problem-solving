@@ -24,6 +24,7 @@ LANGUAGE_EXTENSIONS = {
     "C++": {".cpp", ".cc", ".cxx"},
     "C": {".c"},
     "TypeScript": {".ts"},
+    "SQL": {".sql"},
 }
 
 LANGUAGE_ALIASES = {lang.lower(): lang for lang in LANGUAGE_EXTENSIONS}
