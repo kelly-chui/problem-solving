@@ -1,26 +1,23 @@
 #!/usr/bin/env python3
-"""Add links from README problem entries to matching solution files."""
+"""Update README problem entries with links to matching solution files."""
 
+from __future__ import annotations
+
+import argparse
 from pathlib import Path
 import re
 import unicodedata
-from typing import Optional
 from urllib.parse import quote
 
 README = Path("README.md")
-
-IGNORED_DIRS = {
-    ".git",
-    ".venv",
-    "venv",
-    "__pycache__",
-    "node_modules",
-}
+IGNORED_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules"}
 
 PLATFORM_DIRS = {
     "leetcode": "leetcode",
     "codeforces": "codeforces",
     "boj": "boj",
+    "sw expert academy": "swexpertacademy",
+    "swea": "swexpertacademy",
 }
 
 LANGUAGE_EXTENSIONS = {
@@ -32,271 +29,160 @@ LANGUAGE_EXTENSIONS = {
     "SQL": {".sql"},
 }
 
-ENTRY_RE = re.compile(r"^(\s*\- )(.*)$")
+LANGUAGE_ALIASES = {
+    **{lang.lower(): lang for lang in LANGUAGE_EXTENSIONS},
+    "mysql": "SQL",
+}
 
+ENTRY_RE = re.compile(r"^(\s*- )(.+)$")
 PROBLEM_RE = re.compile(
-    r"(?i)\b(LeetCode|Codeforces|BOJ)\s*(\d+)"
+    r"(?i)\b(LeetCode|Codeforces|BOJ|SW Expert Academy|SWEA)\s*(\d+[A-Za-z]?)"
 )
-
-PROGRAMMERS_RE = re.compile(
-    r"^Programmers\s*:?\s*(.+)$",
-    re.IGNORECASE,
-)
-
-LANGUAGE_LINK_RE = re.compile(
-    r"\[([^\]]+)\]\((?:\./)?[^)]*\)"
-)
-
-LANGUAGE_RE = re.compile(
-    r"(?:Python|Swift|C\+\+|C|TypeScript|SQL)"
-)
+PROGRAMMERS_RE = re.compile(r"^Programmers\s*:?\s*(.+)$", re.IGNORECASE)
+LINK_LABEL_RE = re.compile(r"\[([^\]]+)\]\((?:\./)?[^)]*\)")
 
 
-def solution_files() -> list[Path]:
+def collect_solution_files(root: Path = Path(".")) -> list[Path]:
     return [
         path
-        for path in Path(".").rglob("*")
-        if path.is_file()
-        and not any(part in IGNORED_DIRS for part in path.parts)
+        for path in root.rglob("*")
+        if path.is_file() and not any(part in IGNORED_DIRS for part in path.parts)
     ]
 
 
 def normalize_title(title: str) -> str:
     normalized = unicodedata.normalize("NFKC", title).lower()
-
-    return "".join(
-        char
-        for char in normalized
-        if char.isalnum()
-    )
+    return "".join(ch for ch in normalized if ch.isalnum())
 
 
-def language_for_path(path: str) -> Optional[str]:
-    suffix = Path(path).suffix.lower()
-
-    return next(
-        (
-            language
-            for language, extensions in LANGUAGE_EXTENSIONS.items()
-            if suffix in extensions
-        ),
-        None,
-    )
+def normalize_languages(raw: str) -> list[str]:
+    cleaned = raw.replace("▲", "").replace("/", ",")
+    result: list[str] = []
+    for token in cleaned.split(","):
+        canonical = LANGUAGE_ALIASES.get(token.strip().lower())
+        if canonical and canonical not in result:
+            result.append(canonical)
+    return result
 
 
-def problem_matches(
-    files: list[Path],
-    platform: str,
-    number: str,
-    language: str,
-) -> list[Path]:
-
-    platform_dir = PLATFORM_DIRS[platform.lower()]
-
-    number_re = re.compile(
-        rf"(?i)"
-        rf"(?<!\d)"
-        rf"(?:leetcode|codeforces|boj)?"
-        rf"[_-]?"
-        rf"{re.escape(number)}"
-        rf"(?=\D|$)"
-    )
-
-    extensions = LANGUAGE_EXTENSIONS.get(language, set())
-
-    return [
-        path
-        for path in files
-        if platform_dir.lower() in str(path).lower()
-        and number_re.search(path.stem)
-        and path.suffix.lower() in extensions
-    ]
-
-
-def programmers_matches(
-    files: list[Path],
-    title: str,
-    language: str,
-) -> list[Path]:
-
-    extensions = LANGUAGE_EXTENSIONS.get(language, set())
-
-    if not extensions:
-        return []
-
-    normalized_title = normalize_title(title)
-
-    return [
-        path
-        for path in files
-        if any(part.lower() == "programmers" for part in path.parts)
-        and path.suffix.lower() in extensions
-        and normalized_title in normalize_title(path.stem)
-    ]
-
-
-def plain_entry(entry: str) -> str:
-    """
-    Convert an already-linked README entry back into:
-
-        Problem title - Swift, Python
-    """
-
-    if " — " not in entry:
-        return entry
-
-    title, links = entry.split(" — ", 1)
-
-    languages = LANGUAGE_LINK_RE.findall(links)
-
-    if not languages:
-        return entry
-
-    languages = list(dict.fromkeys(languages))
-
-    return f"{title} - {', '.join(languages)}"
-
-
-def parse_entry(
-    entry: str,
-) -> Optional[tuple[str, list[str]]]:
-    """
-    Return:
-
-        (problem title, languages)
-
-    Examples:
-
-        LeetCode 1. Two Sum - Swift, Python
-            ->
-        ("LeetCode 1. Two Sum", ["Swift", "Python"])
-
-        Programmers: 두 수의 합 - Swift
-            ->
-        ("Programmers: 두 수의 합", ["Swift"])
-    """
+def parse_entry(entry: str) -> tuple[str, list[str]] | None:
+    """Parse either a linked entry ('Title — [Lang](url)') or plain ('Title - Lang')."""
+    if " — " in entry:
+        title, links = entry.split(" — ", 1)
+        labels = LINK_LABEL_RE.findall(links)
+        languages = normalize_languages(", ".join(labels))
+        return (title, languages) if languages else None
 
     if " - " not in entry:
         return None
 
-    title, language_part = entry.rsplit(" - ", 1)
+    title, lang_part = entry.rsplit(" - ", 1)
+    # Collapse duplicated suffixes like "Programmers Foo - Swift - Swift"
+    while " - " in title and normalize_languages(title.rsplit(" - ", 1)[1]):
+        prev_title, prev_lang = title.rsplit(" - ", 1)
+        if normalize_languages(prev_lang) == normalize_languages(lang_part):
+            title = prev_title
+        else:
+            break
 
-    language_part = language_part.replace(" ▲", "")
-
-    languages = [
-        language.strip()
-        for language in language_part.split(",")
-        if language.strip() in LANGUAGE_EXTENSIONS
-    ]
-
-    if not languages:
-        return None
-
-    return title, list(dict.fromkeys(languages))
+    languages = normalize_languages(lang_part)
+    return (title, languages) if languages else None
 
 
-def find_matches(
-    files: list[Path],
-    title: str,
-    language: str,
-) -> list[Path]:
+def find_matches(files: list[Path], title: str, language: str) -> list[Path]:
+    extensions = LANGUAGE_EXTENSIONS.get(language, set())
+    if not extensions:
+        return []
 
     problem = PROBLEM_RE.search(title)
-
     if problem:
         platform, number = problem.groups()
-
-        return problem_matches(
-            files,
-            platform,
-            number,
-            language,
+        platform_dir = PLATFORM_DIRS[platform.lower()]
+        number_re = re.compile(
+            rf"(?i)(?<!\d)(?:leetcode|codeforces|boj|swea)?[_-]?{re.escape(number)}(?=\D|$)"
+        )
+        return sorted(
+            path
+            for path in files
+            if platform_dir in (part.lower() for part in path.parts)
+            and path.suffix.lower() in extensions
+            and number_re.search(path.stem)
         )
 
-    programmer = PROGRAMMERS_RE.match(title)
-
-    if programmer:
-        programmer_title = programmer.group(1)
-
-        return programmers_matches(
-            files,
-            programmer_title,
-            language,
+    programmers = PROGRAMMERS_RE.match(title)
+    if programmers:
+        target = normalize_title(programmers.group(1))
+        candidates = sorted(
+            path
+            for path in files
+            if "programmers" in (part.lower() for part in path.parts)
+            and path.suffix.lower() in extensions
         )
+        exact = [path for path in candidates if normalize_title(path.stem) == target]
+        if exact:
+            return exact
+        return [path for path in candidates if target in normalize_title(path.stem)]
 
     return []
 
 
-def link_entry(
-    entry: str,
-    files: list[Path],
-) -> str:
-
-    entry = plain_entry(entry)
-
+def link_entry(entry: str, files: list[Path]) -> str:
     parsed = parse_entry(entry)
-
     if not parsed:
         return entry
 
     title, languages = parsed
-
-    links = []
-
+    links: list[str] = []
     for language in languages:
-        paths = find_matches(
-            files,
-            title,
-            language,
-        )
+        for path in find_matches(files, title, language):
+            target = quote(path.as_posix(), safe="/._-+")
+            links.append(f"[{language}](./{target})")
 
-        for path in paths:
-            target = quote(
-                path.as_posix(),
-                safe="/._-+",
-            )
+    return f"{title} — {', '.join(links)}" if links else entry
 
-            links.append(
-                f"[{language}](./{target})"
-            )
 
-    if not links:
-        return entry
+def update_readme(readme_path: Path = README, dry_run: bool = False) -> int:
+    text = readme_path.read_text(encoding="utf-8")
+    files = collect_solution_files()
 
-    return f"{title} — {', '.join(links)}"
+    updated_lines: list[str] = []
+    changed = 0
+
+    for line in text.splitlines(keepends=True):
+        raw = line.rstrip("\n")
+        match = ENTRY_RE.match(raw)
+        if not match:
+            updated_lines.append(line)
+            continue
+
+        new_raw = match.group(1) + link_entry(match.group(2), files)
+        if new_raw != raw:
+            changed += 1
+            if dry_run:
+                print(f"- {raw}\n+ {new_raw}")
+        newline = "\n" if line.endswith("\n") else ""
+        updated_lines.append(new_raw + newline)
+
+    result = "".join(updated_lines)
+    if not result.endswith("\n"):
+        result += "\n"
+
+    if not dry_run and result != text:
+        readme_path.write_text(result, encoding="utf-8")
+
+    return changed
 
 
 def main() -> None:
-    text = README.read_text(encoding="utf-8")
-
-    files = solution_files()
-
-    updated = []
-
-    for line in text.splitlines(keepends=True):
-        match = ENTRY_RE.match(
-            line.rstrip("\n")
-        )
-
-        if not match:
-            updated.append(line)
-            continue
-
-        newline = "\n" if line.endswith("\n") else ""
-
-        updated.append(
-            match.group(1)
-            + link_entry(
-                match.group(2),
-                files,
-            )
-            + newline
-        )
-
-    README.write_text(
-        "".join(updated),
-        encoding="utf-8",
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--dry-run", action="store_true", help="Preview changes without modifying README.md"
     )
+    args = parser.parse_args()
+
+    changed = update_readme(dry_run=args.dry_run)
+    action = "Would update" if args.dry_run else "Updated"
+    print(f"{action} {changed} entr{'y' if changed == 1 else 'ies'}.")
 
 
 if __name__ == "__main__":
