@@ -883,13 +883,6 @@
   - BOJ 4288: Pick-up sticks — [Swift](./swift/boj/boj4288.swift)
   - BOJ 6126: Cow Cash — [C++](./cpp/boj/boj6126.cpp)
 
-- Jun 14
-  - Programmers: 강원도에 위치한 생산공장 목록 출력하기 — [SQL](./sql/programmers/%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%83%E1%85%A9%E1%84%8B%E1%85%A6%20%E1%84%8B%E1%85%B1%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A1%E1%86%AB%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%BC%20%E1%84%86%E1%85%A9%E1%86%A8%E1%84%85%E1%85%A9%E1%86%A8%20%E1%84%8E%E1%85%AE%E1%86%AF%E1%84%85%E1%85%A7%E1%86%A8%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5.sql)
-  - Programmers: 동물의 아이디와 이름 — [SQL](./sql/programmers/%E1%84%83%E1%85%A9%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%8B%E1%85%B4%20%E1%84%8B%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B5%E1%84%8B%E1%85%AA%20%E1%84%8B%E1%85%B5%E1%84%85%E1%85%B3%E1%86%B7.sql)
-  - Programmers: 상위 n개 레코드 — [SQL](./sql/programmers/%E1%84%89%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B1%20n%E1%84%80%E1%85%A2%20%E1%84%85%E1%85%A6%E1%84%8F%E1%85%A9%E1%84%83%E1%85%B3.sql)
-  - Programmers: 어린 동물 찾기 — [SQL](./sql/programmers/%E1%84%8B%E1%85%A5%E1%84%85%E1%85%B5%E1%86%AB%20%E1%84%83%E1%85%A9%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%20%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%80%E1%85%B5.sql)
-  - LeetCode 570: Managers with at Least 5 Direct Reports — [SQL](./sql/leetcode/leetcode570.sql)
-
 - Jun 13
   - BOJ 1562: 계단 수 — [Swift](./swift/boj/boj1562.swift)
   - Programmers: 빛의 경로 사이클 — [Swift](./swift/programmers/%E1%84%87%E1%85%B5%E1%86%BE%E1%84%8B%E1%85%B4%20%E1%84%80%E1%85%A7%E1%86%BC%E1%84%85%E1%85%A9%20%E1%84%89%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%8F%E1%85%B3%E1%86%AF.swift)
@@ -905,7 +898,6 @@
 - Jun 10
   - BOJ 16918: 봄버맨 — [Swift](./swift/boj/boj16918.swift)
   - BOJ 16967: 배열 복원하기 — [Swift](./swift/boj/boj16967.swift)
-  - LeetCode 570: Managers with at Least 5 Direct Reports — [SQL](./sql/leetcode/leetcode570.sql)
 
 </details>
 
