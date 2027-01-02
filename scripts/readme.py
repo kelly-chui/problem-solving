@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Update README problem entries with links to matching solution files."""
 
 from __future__ import annotations
 
@@ -17,7 +16,6 @@ PLATFORM_DIRS = {
     "codeforces": "codeforces",
     "boj": "boj",
     "sw expert academy": "swexpertacademy",
-    "swea": "swexpertacademy",
 }
 
 LANGUAGE_EXTENSIONS = {
@@ -26,17 +24,13 @@ LANGUAGE_EXTENSIONS = {
     "C++": {".cpp", ".cc", ".cxx"},
     "C": {".c"},
     "TypeScript": {".ts"},
-    "SQL": {".sql"},
 }
 
-LANGUAGE_ALIASES = {
-    **{lang.lower(): lang for lang in LANGUAGE_EXTENSIONS},
-    "mysql": "SQL",
-}
+LANGUAGE_ALIASES = {lang.lower(): lang for lang in LANGUAGE_EXTENSIONS}
 
 ENTRY_RE = re.compile(r"^(\s*- )(.+)$")
 PROBLEM_RE = re.compile(
-    r"(?i)\b(LeetCode|Codeforces|BOJ|SW Expert Academy|SWEA)\s*(\d+[A-Za-z]?)"
+    r"(?i)\b(LeetCode|Codeforces|BOJ|SW Expert Academy)\s*(\d+[A-Za-z]?)"
 )
 PROGRAMMERS_RE = re.compile(r"^Programmers\s*:?\s*(.+)$", re.IGNORECASE)
 LINK_LABEL_RE = re.compile(r"\[([^\]]+)\]\((?:\./)?[^)]*\)")
